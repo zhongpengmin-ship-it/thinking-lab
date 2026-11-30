@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29 05:44 UTC",
-  "date_display": "Sunday · 29 November 2026",
+  "generated_at": "2026-11-30 06:20 UTC",
+  "date_display": "Monday · 30 November 2026",
   "world": [
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Christmas market 'absolutely vital' for businesses",
-      "link": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28",
+      "title": "What's a tax code? And why you should check yours",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30",
       "language": "EN"
     },
     {
@@ -20,10 +20,18 @@
     },
     {
       "category": "world",
-      "source": "BBC World",
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "source": "FT中文网",
+      "title": "一周世界舆论聚焦：高市支持ICC与美国301关税对华影响",
+      "link": "https://www.ftchinese.com/story/48c79d12-5d96-4e3b-b139-8e191f00f55e",
       "published": "2026-11-29",
+      "language": "中文"
+    },
+    {
+      "category": "world",
+      "source": "BBC World",
+      "title": "Kim Jong Un to visit China, says state media",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30",
       "language": "EN"
     },
     {
@@ -53,16 +61,16 @@
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-      "link": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27",
+      "title": "Warm hub expecting more users after energy bill rise",
+      "link": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC World",
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-29",
       "language": "EN"
     },
@@ -85,17 +93,17 @@
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Will new energy fixes cost more in January?",
-      "link": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27",
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC World",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29",
       "language": "EN"
     },
     {
@@ -117,17 +125,17 @@
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-      "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-26",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC World",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28",
+      "title": "Switzerland votes to ease strict arms export rules",
+      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29",
       "language": "EN"
     },
     {
@@ -141,27 +149,59 @@
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Asia made a big AI bet on Nvidia. What happens now?",
-      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-26",
+      "title": "Christmas market 'absolutely vital' for businesses",
+      "link": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Car finance compensation payments explained",
-      "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-26",
+      "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
+      "link": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-27",
       "language": "EN"
     }
   ],
   "energy": [
     {
       "category": "energy",
+      "source": "BBC Business",
+      "title": "Warm hub expecting more users after energy bill rise",
+      "link": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30",
+      "language": "EN"
+    },
+    {
+      "category": "energy",
+      "source": "BBC World",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29",
+      "language": "EN"
+    },
+    {
+      "category": "energy",
+      "source": "BBC Business",
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30",
+      "language": "EN"
+    },
+    {
+      "category": "energy",
       "source": "BBC World",
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
       "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-28",
+      "language": "EN"
+    },
+    {
+      "category": "energy",
+      "source": "BBC Business",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29",
       "language": "EN"
     },
     {
@@ -177,17 +217,17 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido",
-      "link": "https://asia.nikkei.com/spotlight/datawatch/japan-s-tourist-boom-does-not-spread-far-from-tokyo-osaka-hokkaido",
-      "published": "2026-11-29",
+      "title": "North Korea's Kim Jong Un to visit China 'soon' at invitation of Xi",
+      "link": "https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-to-visit-china-soon-at-invitation-of-xi",
+      "published": "2026-11-30",
       "language": "EN"
     },
     {
       "category": "asia",
       "source": "BBC World",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28",
+      "title": "Kim Jong Un to visit China, says state media",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30",
       "language": "EN"
     },
     {
@@ -217,17 +257,17 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch",
-      "link": "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-s-ev-subsidy-program-runs-dry-leaving-dealers-and-drivers-in-lurch",
-      "published": "2026-11-29",
+      "title": "Nuclear power plants in Japan face risk of data breaches",
+      "link": "https://asia.nikkei.com/spotlight/cybersecurity/nuclear-power-plants-in-japan-face-risk-of-data-breaches",
+      "published": "2026-11-30",
       "language": "EN"
     },
     {
       "category": "asia",
       "source": "BBC World",
-      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-      "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29",
       "language": "EN"
     },
     {
@@ -249,25 +289,17 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Mitsubishi Corp. sidesteps China risk with Uzbekistan tungsten deal",
-      "link": "https://asia.nikkei.com/business/materials/mitsubishi-corp.-sidesteps-china-risk-with-uzbekistan-tungsten-deal",
-      "published": "2026-11-29",
+      "title": "Japan's regional banks roiled by rising rates after three-decade lull",
+      "link": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-regional-banks-roiled-by-rising-rates-after-three-decade-lull",
+      "published": "2026-11-30",
       "language": "EN"
     },
     {
       "category": "asia",
       "source": "BBC World",
-      "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-      "link": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "BBC Business",
-      "title": "US announces new tariffs on host of countries including China",
-      "link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-26",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28",
       "language": "EN"
     },
     {
@@ -281,25 +313,33 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "A school for North Korean defector children tests South Korean tolerance",
-      "link": "https://asia.nikkei.com/business/education/a-school-for-north-korean-defector-children-tests-south-korean-tolerance",
-      "published": "2026-11-29",
+      "title": "Japanese companies feel heat from Chinese rivals worldwide, data shows",
+      "link": "https://asia.nikkei.com/business/companies/japanese-companies-feel-heat-from-chinese-rivals-worldwide-data-shows",
+      "published": "2026-11-30",
       "language": "EN"
     },
     {
       "category": "asia",
-      "source": "Nikkei Asia",
-      "title": "China responds to Taiwan election with new call for 'reunification'",
-      "link": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/china-responds-to-taiwan-election-with-new-call-for-reunification",
-      "published": "2026-11-29",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "Nikkei Asia",
-      "title": "Linear thinking: Can Japan's fastest train speed up inland economies?",
-      "link": "https://asia.nikkei.com/spotlight/big-in-asia/linear-thinking-can-japan-s-fastest-train-speed-up-inland-economies",
+      "source": "BBC World",
+      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
+      "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-28",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "Nikkei Asia",
+      "title": "Bank of Japan chief signals strong chance of December rate hike",
+      "link": "https://asia.nikkei.com/economy/bank-of-japan/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
+      "published": "2026-11-30",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "Nikkei Asia",
+      "title": "Japanese companies aim to spur tourist spending under new tax-free system",
+      "link": "https://asia.nikkei.com/business/travel-leisure/japanese-companies-aim-to-spur-tourist-spending-under-new-tax-free-system",
+      "published": "2026-11-30",
       "language": "EN"
     }
   ],
@@ -347,9 +387,9 @@
     {
       "category": "ideas",
       "source": "BBC World",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28",
+      "title": "Why Spain's election is so important",
+      "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29",
       "language": "EN"
     },
     {
@@ -387,9 +427,9 @@
     {
       "category": "ideas",
       "source": "BBC World",
-      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-      "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28",
+      "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29",
       "language": "EN"
     },
     {
@@ -411,9 +451,9 @@
     {
       "category": "ideas",
       "source": "BBC World",
-      "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
-      "link": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28",
       "language": "EN"
     },
     {
@@ -427,17 +467,25 @@
     {
       "category": "ideas",
       "source": "BBC Business",
-      "title": "Car finance compensation payments explained",
-      "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-26",
+      "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
+      "link": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-23",
+      "language": "EN"
+    },
+    {
+      "category": "ideas",
+      "source": "BBC World",
+      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
+      "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28",
       "language": "EN"
     },
     {
       "category": "ideas",
       "source": "BBC Business",
-      "title": "US stocks fall further as fears over AI intensify",
-      "link": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-25",
+      "title": "Should AI be judging our credit worthiness?",
+      "link": "https://www.bbc.co.uk/news/articles/c6d94pzk9vleo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-20",
       "language": "EN"
     }
   ],
@@ -445,17 +493,17 @@
     [
       "BBC Business",
       "ok",
-      13
+      15
     ],
     [
       "BBC World",
       "ok",
-      10
+      14
     ],
     [
       "BBC Technology",
       "ok",
-      6
+      5
     ],
     [
       "BIS",
@@ -504,8 +552,8 @@
     ],
     [
       "FT中文网",
-      "ok 0",
-      0
+      "ok 1",
+      1
     ],
     [
       "财新",
@@ -559,8 +607,8 @@
     ],
     [
       "Nikkei Asia",
-      "ok 17",
-      12
+      "ok 18",
+      13
     ],
     [
       "Project Syndicate",
