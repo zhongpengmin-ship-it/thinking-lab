@@ -1,45 +1,37 @@
 {
-  "generated_at": "2026-12-02 20:12 UTC",
-  "date_display": "Wednesday · 02 December 2026",
+  "generated_at": "2026-12-03 23:52 UTC",
+  "date_display": "Thursday · 03 December 2026",
   "world": [
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Decision on Rosebank oil field likely to be pushed into next year",
-      "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "Project Syndicate",
-      "title": "America Needs Wage-Led Growth",
-      "link": "https://www.project-syndicate.org/commentary/us-democrats-need-a-strategy-based-on-wage-led-growth-by-teresa-ghilarducci-and-rick-mcgahey-2026-12",
-      "published": "2026-12-02",
+      "title": "Populists Are Fighting the Wrong Economic Battle",
+      "link": "https://www.project-syndicate.org/commentary/why-workers-are-getting-a-smaller-slice-of-the-economic-pie-by-kenneth-rogoff-2026-12",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
       "category": "world",
-      "source": "FT中文网",
-      "title": "万物新生借“不止回收 严选二手”新战略保持强劲增长",
-      "link": "https://www.ftchinese.com/story/c05abbaa-6033-407c-a363-436397aa8a99",
-      "published": "2026-12-01",
-      "language": "中文"
-    },
-    {
-      "category": "world",
       "source": "BBC World",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "财新",
-      "title": "黄仁勋缺席华盛顿GTC 英伟达宣布聚焦美国本土制造与太空算力合作",
-      "link": "https://www.caixin.com/2026-12-02/102511043.html",
-      "published": "2026-12-02",
+      "title": "离岸信托税制起步 学者建议完善征税规则、协调法律冲突",
+      "link": "https://economy.caixin.com/2026-12-04/102511510.html",
+      "published": "2026-12-04",
       "language": "中文"
     },
     {
@@ -69,57 +61,49 @@
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Open second bank account in case of cyber shutdown, Britons told",
-      "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "Project Syndicate",
-      "title": "The AI Boom Is Not a Bubble",
-      "link": "https://www.project-syndicate.org/commentary/ai-not-a-bubble-given-macro-data-and-historical-comparisons-by-nouriel-roubini-2026-12",
+      "title": "America Needs Wage-Led Growth",
+      "link": "https://www.project-syndicate.org/commentary/us-democrats-need-a-strategy-based-on-wage-led-growth-by-teresa-ghilarducci-and-rick-mcgahey-2026-12",
       "published": "2026-12-02",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC World",
-      "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-      "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "财新",
-      "title": "王喆：中国新经济指数续创新高，劳动和资本投入上升",
-      "link": "https://opinion.caixin.com/2026-12-02/102511002.html",
-      "published": "2026-12-02",
+      "title": "沙特投资部长率百人代表团到访印尼 欲加强与亚洲的合作",
+      "link": "https://www.caixin.com/2026-12-03/102511493.html",
+      "published": "2026-12-03",
       "language": "中文"
     },
     {
       "category": "world",
       "source": "WTO",
-      "title": "Services domestic regulation disciplines enter into force for Kazakhstan",
-      "link": "https://www.wto.org/english/news_e/news26_e/jssdr_25nov26_566_e.htm",
+      "title": "Joint symposium explores enabling ecosystems for health products manufacturing",
+      "link": "https://www.wto.org/english/news_e/news26_e/heal_25nov26_573_e.htm",
       "published": "2026-11-25",
       "language": "EN"
     },
     {
       "category": "world",
-      "source": "BBC Technology",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28",
-      "language": "EN"
-    },
-    {
-      "category": "world",
       "source": "BBC Business",
-      "title": "Where will Warren Buffett's billions go?",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
@@ -133,41 +117,33 @@
     {
       "category": "world",
       "source": "BBC World",
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
+      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "财新",
-      "title": "AI第二章：一吉瓦算力为什么能卖近1000亿美元",
-      "link": "https://opinion.caixin.com/2026-12-02/102510921.html",
-      "published": "2026-12-02",
+      "title": "印尼主权基金CEO：全球经济格局重构 亚洲需要更多联结",
+      "link": "https://www.caixin.com/2026-12-03/102511476.html",
+      "published": "2026-12-03",
       "language": "中文"
     },
     {
       "category": "world",
       "source": "WTO",
-      "title": "Brazil requests dispute panel regarding additional duties imposed by the United States",
-      "link": "https://www.wto.org/english/news_e/news26_e/dsb_24nov26_563_e.htm",
-      "published": "2026-11-24",
-      "language": "EN"
-    },
-    {
-      "category": "world",
-      "source": "BBC Technology",
-      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28",
+      "title": "Services domestic regulation disciplines enter into force for Kazakhstan",
+      "link": "https://www.wto.org/english/news_e/news26_e/jssdr_25nov26_566_e.htm",
+      "published": "2026-11-25",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
@@ -181,65 +157,57 @@
     {
       "category": "world",
       "source": "BBC World",
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
+      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+      "link": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "财新",
-      "title": "分析｜欧盟发起对中国SAF反倾销税调查 能否降低中国原料依赖？",
-      "link": "https://companies.caixin.com/2026-12-02/102511120.html",
-      "published": "2026-12-02",
+      "title": "美政府吁加快部署抗量子密码技术以对抗AI 八家科技公司表态支持",
+      "link": "https://international.caixin.com/2026-12-03/102511470.html",
+      "published": "2026-12-03",
       "language": "中文"
     },
     {
       "category": "world",
       "source": "WTO",
-      "title": "Members review trade trends for farm products, agricultural policies, and discuss food security",
-      "link": "https://www.wto.org/english/news_e/news26_e/agri_24nov26_571_e.htm",
+      "title": "Brazil requests dispute panel regarding additional duties imposed by the United States",
+      "link": "https://www.wto.org/english/news_e/news26_e/dsb_24nov26_563_e.htm",
       "published": "2026-11-24",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-      "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
-      "language": "EN"
-    },
-    {
-      "category": "world",
-      "source": "Project Syndicate",
-      "title": "Taxing Oligarchs Is Not Enough",
-      "link": "https://www.project-syndicate.org/commentary/economic-policy-must-preempt-oligarchy-not-chase-oligarchs-by-mariana-mazzucato-2026-11",
-      "published": "2026-11-30",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "财新",
-      "title": "美国华尔街和政商界领袖缅怀巴菲特：我们失去了一位传奇人物",
-      "link": "https://international.caixin.com/2026-12-02/102510917.html",
-      "published": "2026-12-02",
+      "title": "西安市住房贷款发放政策引争议 住建局与金融监管如何加强沟通？",
+      "link": "https://finance.caixin.com/2026-12-03/102511421.html",
+      "published": "2026-12-03",
       "language": "中文"
     },
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
+      "title": "Scottish Budget 2027-28: What could you be paying in tax?",
+      "link": "https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "财新",
-      "title": "黄仁勋接受美众议院闭门质询 称英伟达遵守所有美国相关法规",
-      "link": "https://international.caixin.com/2026-12-02/102510705.html",
-      "published": "2026-12-02",
+      "title": "夜读精选｜欧洲部分汽车工厂产能利用率偏低 中国车企有何机会？",
+      "link": "https://www.caixin.com/2026-12-03/102511459.html",
+      "published": "2026-12-03",
       "language": "中文"
     }
   ],
@@ -247,41 +215,17 @@
     {
       "category": "energy",
       "source": "BBC Business",
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
+      "language": "EN"
+    },
+    {
+      "category": "energy",
+      "source": "BBC Business",
       "title": "Decision on Rosebank oil field likely to be pushed into next year",
       "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-02",
-      "language": "EN"
-    },
-    {
-      "category": "energy",
-      "source": "BBC Business",
-      "title": "Should I fix my energy bill? Four things to consider as prices soar",
-      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30",
-      "language": "EN"
-    },
-    {
-      "category": "energy",
-      "source": "BBC Business",
-      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30",
-      "language": "EN"
-    },
-    {
-      "category": "energy",
-      "source": "BBC Business",
-      "title": "Some Scots in higher council tax bands to get £100 energy payment",
-      "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30",
-      "language": "EN"
-    },
-    {
-      "category": "energy",
-      "source": "BBC Business",
-      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-      "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30",
       "language": "EN"
     }
   ],
@@ -289,17 +233,57 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Mizuho Trust, Nasdaq to help match Japan companies with overseas investors",
-      "link": "https://asia.nikkei.com/business/finance/mizuho-trust-nasdaq-to-help-match-japan-companies-with-overseas-investors",
-      "published": "2026-12-03",
+      "title": "Jefferies' Japan venture targets $620mn in revenue: SMBC Nikko head",
+      "link": "https://asia.nikkei.com/business/markets/equities/jefferies-japan-venture-targets-620mn-in-revenue-smbc-nikko-head",
+      "published": "2026-12-04",
       "language": "EN"
     },
     {
       "category": "asia",
       "source": "BBC Business",
-      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "BBC World",
+      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+      "link": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "财新",
+      "title": "沙特投资部长率百人代表团到访印尼 欲加强与亚洲的合作",
+      "link": "https://www.caixin.com/2026-12-03/102511493.html",
+      "published": "2026-12-03",
+      "language": "中文"
+    },
+    {
+      "category": "asia",
+      "source": "WTO",
+      "title": "Germany contributes EUR 150,000 to promote safe agricultural trade in developing countries",
+      "link": "https://www.wto.org/english/news_e/pres26_e/pr999_569_e.htm",
+      "published": "2026-11-30",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "Nikkei Asia",
+      "title": "Japan goes small on solar as rest of Asia goes big",
+      "link": "https://asia.nikkei.com/spotlight/policy-asia/japan-goes-small-on-solar-as-rest-of-asia-goes-big",
+      "published": "2026-12-04",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "BBC Business",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
@@ -313,57 +297,9 @@
     {
       "category": "asia",
       "source": "财新",
-      "title": "王喆：中国新经济指数续创新高，劳动和资本投入上升",
-      "link": "https://opinion.caixin.com/2026-12-02/102511002.html",
-      "published": "2026-12-02",
-      "language": "中文"
-    },
-    {
-      "category": "asia",
-      "source": "WTO",
-      "title": "Germany contributes EUR 150,000 to promote safe agricultural trade in developing countries",
-      "link": "https://www.wto.org/english/news_e/pres26_e/pr999_569_e.htm",
-      "published": "2026-11-30",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "BBC Technology",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "Nikkei Asia",
-      "title": "JAL, Mitsubishi Heavy team on aircraft maintenance as Asia demand grows",
-      "link": "https://asia.nikkei.com/business/business-trends/jal-mitsubishi-heavy-team-on-aircraft-maintenance-as-asia-demand-grows",
+      "title": "印尼主权基金CEO：全球经济格局重构 亚洲需要更多联结",
+      "link": "https://www.caixin.com/2026-12-03/102511476.html",
       "published": "2026-12-03",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "BBC Business",
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "BBC World",
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "财新",
-      "title": "分析｜欧盟发起对中国SAF反倾销税调查 能否降低中国原料依赖？",
-      "link": "https://companies.caixin.com/2026-12-02/102511120.html",
-      "published": "2026-12-02",
       "language": "中文"
     },
     {
@@ -377,41 +313,81 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "South Korea's Amorepacific returns to Japan luxury skincare market",
-      "link": "https://asia.nikkei.com/business/consumer/south-korea-s-amorepacific-returns-to-japan-luxury-skincare-market",
-      "published": "2026-12-02",
+      "title": "China's warm welcome of Kim Jong Un masks power plays over Russia",
+      "link": "https://asia.nikkei.com/spotlight/comment/china-s-warm-welcome-of-kim-jong-un-masks-power-plays-over-russia",
+      "published": "2026-12-04",
       "language": "EN"
     },
     {
       "category": "asia",
       "source": "BBC Business",
-      "title": "US issues rare warning over risks of doing business in China",
-      "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
       "category": "asia",
-      "source": "BBC World",
-      "title": "India wants a bigger parliament – but who wins, who loses?",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "WTO",
-      "title": "Trade-facilitating measures help offset rise in new G20 trade restrictions",
-      "link": "https://www.wto.org/english/news_e/news26_e/tmg20_23nov26_559_e.htm",
-      "published": "2026-11-23",
-      "language": "EN"
+      "source": "财新",
+      "title": "夜读精选｜欧洲部分汽车工厂产能利用率偏低 中国车企有何机会？",
+      "link": "https://www.caixin.com/2026-12-03/102511459.html",
+      "published": "2026-12-03",
+      "language": "中文"
     },
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Nvidia's AI supply chain stretched to limit by latest US export controls",
-      "link": "https://asia.nikkei.com/business/technology/tech-asia/nvidia-s-ai-supply-chain-stretched-to-limit-by-latest-us-export-controls",
+      "title": "Japan eyes higher bar for shareholder proposals as corporate burden grows",
+      "link": "https://asia.nikkei.com/spotlight/esg/japan-eyes-higher-bar-for-shareholder-proposals-as-corporate-burden-grows",
+      "published": "2026-12-04",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "BBC Business",
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-02",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "财新",
+      "title": "中国籍留学生涉嫌在东京马喰町站推人坠轨致死 案卷移送检方",
+      "link": "https://international.caixin.com/2026-12-03/102511428.html",
+      "published": "2026-12-03",
+      "language": "中文"
+    },
+    {
+      "category": "asia",
+      "source": "Nikkei Asia",
+      "title": "China to invite gig workers to Communist Party congress as delegates",
+      "link": "https://asia.nikkei.com/politics/china-to-invite-gig-workers-to-communist-party-congress-as-delegates",
+      "published": "2026-12-04",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "BBC Business",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "财新",
+      "title": "推动“民告官”入法 中国行政法学拓荒者朱维究逝世｜讣闻",
+      "link": "https://www.caixin.com/2026-12-03/102511344.html",
+      "published": "2026-12-03",
+      "language": "中文"
+    },
+    {
+      "category": "asia",
+      "source": "Nikkei Asia",
+      "title": "Japan hotel rates reach new high as visitors explore country",
+      "link": "https://asia.nikkei.com/business/travel-leisure/japan-hotel-rates-reach-new-high-as-visitors-explore-country",
+      "published": "2026-12-04",
       "language": "EN"
     },
     {
@@ -421,38 +397,30 @@
       "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-30",
       "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "Nikkei Asia",
-      "title": "Japan's NTT East doubles Indonesia fiber-optic customers in a year",
-      "link": "https://asia.nikkei.com/business/telecommunication/japan-s-ntt-east-doubles-indonesia-fiber-optic-customers-in-a-year",
-      "published": "2026-12-02",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "Nikkei Asia",
-      "title": "'World leader' Southeast Asia targets even deeper cross-border QR payments",
-      "link": "https://asia.nikkei.com/spotlight/asean-money/world-leader-southeast-asia-targets-even-deeper-cross-border-qr-payments",
-      "published": "2026-12-01",
-      "language": "EN"
     }
   ],
   "ideas": [
     {
       "category": "ideas",
-      "source": "Project Syndicate",
-      "title": "The AI Boom Is Not a Bubble",
-      "link": "https://www.project-syndicate.org/commentary/ai-not-a-bubble-given-macro-data-and-historical-comparisons-by-nouriel-roubini-2026-12",
-      "published": "2026-12-02",
+      "source": "BBC Business",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
       "category": "ideas",
-      "source": "BBC Business",
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "source": "财新",
+      "title": "美政府吁加快部署抗量子密码技术以对抗AI 八家科技公司表态支持",
+      "link": "https://international.caixin.com/2026-12-03/102511470.html",
+      "published": "2026-12-03",
+      "language": "中文"
+    },
+    {
+      "category": "ideas",
+      "source": "Project Syndicate",
+      "title": "The Economic Causes of Spain’s Right Turn",
+      "link": "https://www.project-syndicate.org/commentary/economic-drivers-of-spain-right-turn-by-xavier-vives-2026-12",
       "published": "2026-12-02",
       "language": "EN"
     },
@@ -474,42 +442,10 @@
     },
     {
       "category": "ideas",
-      "source": "财新",
-      "title": "AI第二章：一吉瓦算力为什么能卖近1000亿美元",
-      "link": "https://opinion.caixin.com/2026-12-02/102510921.html",
-      "published": "2026-12-02",
-      "language": "中文"
-    },
-    {
-      "category": "ideas",
-      "source": "Project Syndicate",
-      "title": "The Economic Causes of Spain’s Right Turn",
-      "link": "https://www.project-syndicate.org/commentary/economic-drivers-of-spain-right-turn-by-xavier-vives-2026-12",
-      "published": "2026-12-02",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
       "source": "BBC Business",
-      "title": "Warren Buffett: Not your average billionaire",
-      "link": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
-      "source": "BBC World",
-      "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-      "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
-      "source": "BBC Technology",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03",
       "language": "EN"
     },
     {
@@ -523,17 +459,9 @@
     {
       "category": "ideas",
       "source": "Project Syndicate",
-      "title": "A Pro-Worker Agenda for Republicans",
-      "link": "https://www.project-syndicate.org/commentary/republicans-need-a-pro-worker-agenda-after-trump-by-michael-r-strain-2026-12",
-      "published": "2026-12-01",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
-      "source": "BBC Business",
-      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-      "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01",
+      "title": "Gun Buybacks Work, But Not the Way We Thought",
+      "link": "https://www.project-syndicate.org/commentary/gun-buybacks-can-reduce-nonlethal-firearm-injuries-mexico-city-by-aurora-a-ramirez-alvarez-2026-11",
+      "published": "2026-11-27",
       "language": "EN"
     },
     {
@@ -546,34 +474,26 @@
     },
     {
       "category": "ideas",
-      "source": "BBC Technology",
-      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
       "source": "BBC Business",
-      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
-      "source": "BBC World",
-      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-02",
       "language": "EN"
     },
     {
       "category": "ideas",
       "source": "BBC Business",
-      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-      "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30",
+      "title": "Warren Buffett: Not your average billionaire",
+      "link": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02",
+      "language": "EN"
+    },
+    {
+      "category": "ideas",
+      "source": "BBC Business",
+      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+      "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01",
       "language": "EN"
     }
   ],
@@ -581,12 +501,12 @@
     [
       "BBC Business",
       "ok",
-      25
+      23
     ],
     [
       "BBC World",
       "ok",
-      16
+      11
     ],
     [
       "BBC Technology",
@@ -606,12 +526,12 @@
     [
       "IRENA",
       "failed",
-      "HTTP Error 403: Forbidden"
+      "The read operation timed out"
     ],
     [
       "Project Syndicate",
-      "ok 10",
-      5
+      "ok 13",
+      4
     ],
     [
       "The Economist",
@@ -641,12 +561,12 @@
     [
       "FT中文网",
       "ok 1",
-      1
+      0
     ],
     [
       "财新",
       "ok 17",
-      7
+      10
     ],
     [
       "第一财经",
@@ -696,12 +616,12 @@
     [
       "Nikkei Asia",
       "ok 18",
-      7
+      12
     ],
     [
       "Project Syndicate",
-      "ok 10",
-      3
+      "ok 13",
+      2
     ],
     [
       "The Economist",
