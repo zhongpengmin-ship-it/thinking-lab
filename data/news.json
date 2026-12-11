@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-10 13:06 UTC",
-  "date_display": "Thursday · 10 December 2026",
+  "generated_at": "2026-12-11 13:46 UTC",
+  "date_display": "Friday · 11 December 2026",
   "world": [
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10",
+      "title": "UK economy stalls in October but overall growth robust",
+      "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "Project Syndicate",
-      "title": "What Small States Can Teach the World’s Largest Economies",
-      "link": "https://www.project-syndicate.org/commentary/small-countries-should-have-greater-say-in-g20-policy-discussions-by-pepukaye-bardouille-2026-12",
-      "published": "2026-12-09",
+      "title": "Don’t Tax Techlords—Take Their Shares",
+      "link": "https://www.project-syndicate.org/commentary/ai-wealth-belongs-to-society-which-produced-it-by-yanis-varoufakis-2026-12",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC World",
-      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
@@ -45,33 +45,41 @@
     {
       "category": "world",
       "source": "BBC Technology",
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10",
+      "language": "EN"
+    },
+    {
+      "category": "world",
+      "source": "UNCTAD",
+      "title": "Debt transparency: Better data, better decisions 9 Dec 2026 Stronger debt management and transparent reporting increasingly matter, as public debt becomes more complex and pressure on government finances grows.",
+      "link": "https://unctad.org/news/debt-transparency-better-data-better-decisions",
       "published": "2026-12-09",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-      "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "Project Syndicate",
-      "title": "The Illusion of Forward Guidance",
-      "link": "https://www.project-syndicate.org/commentary/woodford-nobel-prize-should-not-renew-interest-in-forward-guidance-by-otmar-issing-2026-12",
-      "published": "2026-12-08",
+      "title": "Congress Must Take Back Anti-Inflation Policy",
+      "link": "https://www.project-syndicate.org/commentary/us-congress-should-address-inflation-directly-by-james-k-galbraith-2026-12",
+      "published": "2026-12-10",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC World",
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
@@ -92,34 +100,26 @@
     },
     {
       "category": "world",
-      "source": "BBC Technology",
-      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-      "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
-      "language": "EN"
-    },
-    {
-      "category": "world",
       "source": "BBC Business",
-      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-      "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "Project Syndicate",
-      "title": "The US Is Becoming More Like China, But Not More State Capitalist",
-      "link": "https://www.project-syndicate.org/commentary/us-like-china-but-not-more-state-capitalist-by-ian-bremmer-2026-12",
-      "published": "2026-12-08",
+      "title": "What Small States Can Teach the World’s Largest Economies",
+      "link": "https://www.project-syndicate.org/commentary/small-countries-should-have-greater-say-in-g20-policy-discussions-by-pepukaye-bardouille-2026-12",
+      "published": "2026-12-09",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC World",
-      "title": "Elephants join search for Indian tiger on the loose for six days",
-      "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10",
+      "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
+      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
@@ -141,25 +141,17 @@
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
-      "language": "EN"
-    },
-    {
-      "category": "world",
-      "source": "Project Syndicate",
-      "title": "Creative Destruction in Europe Hinges on Europe’s Labor Markets",
-      "link": "https://www.project-syndicate.org/commentary/how-europe-can-unleash-creative-disruption-and-maintain-social-welfare-by-philippe-aghion-et-al-2026-12",
-      "published": "2026-12-07",
+      "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC World",
-      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-      "link": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
@@ -181,25 +173,9 @@
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
-      "language": "EN"
-    },
-    {
-      "category": "world",
-      "source": "财新",
-      "title": "艺术作品出入境与税务｜中美文化艺术交流中的法律问题（2）",
-      "link": "https://opinion.caixin.com/2026-12-09/102513605.html",
-      "published": "2026-12-09",
-      "language": "中文"
-    },
-    {
-      "category": "world",
-      "source": "BBC Business",
-      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-      "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
+      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10",
       "language": "EN"
     },
     {
@@ -209,23 +185,31 @@
       "link": "https://companies.caixin.com/2026-12-09/102513585.html",
       "published": "2026-12-09",
       "language": "中文"
+    },
+    {
+      "category": "world",
+      "source": "BBC Business",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10",
+      "language": "EN"
+    },
+    {
+      "category": "world",
+      "source": "财新",
+      "title": "艺术作品出入境与税务｜中美文化艺术交流中的法律问题（2）",
+      "link": "https://opinion.caixin.com/2026-12-09/102513605.html",
+      "published": "2026-12-09",
+      "language": "中文"
     }
   ],
   "energy": [
     {
       "category": "energy",
       "source": "BBC Business",
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
-      "language": "EN"
-    },
-    {
-      "category": "energy",
-      "source": "BBC World",
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
@@ -239,17 +223,9 @@
     {
       "category": "energy",
       "source": "BBC Business",
-      "title": "'Oil costs are so high I boil a kettle to wash up'",
-      "link": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-09",
-      "language": "EN"
-    },
-    {
-      "category": "energy",
-      "source": "BBC Business",
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08",
       "language": "EN"
     }
   ],
@@ -257,9 +233,17 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Auto suppliers flock to India as last hope after souring on Chinese market",
-      "link": "https://asia.nikkei.com/business/automobiles/auto-suppliers-flock-to-india-as-last-hope-after-souring-on-chinese-market",
-      "published": "2026-12-10",
+      "title": "Japan's Takaichi announces $413bn defense budget for next five years",
+      "link": "https://asia.nikkei.com/politics/defense/japan-s-takaichi-announces-413bn-defense-budget-for-next-five-years",
+      "published": "2026-12-11",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "BBC World",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
@@ -267,14 +251,6 @@
       "source": "BBC Business",
       "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
       "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "BBC World",
-      "title": "Elephants join search for Indian tiger on the loose for six days",
-      "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-10",
       "language": "EN"
     },
@@ -296,33 +272,25 @@
     },
     {
       "category": "asia",
-      "source": "Project Syndicate",
-      "title": "The US Is Becoming More Like China, But Not More State Capitalist",
-      "link": "https://www.project-syndicate.org/commentary/us-like-china-but-not-more-state-capitalist-by-ian-bremmer-2026-12",
-      "published": "2026-12-08",
+      "source": "Nikkei Asia",
+      "title": "Japan internal politics drive talks on allowing US nuclear-armed ships",
+      "link": "https://asia.nikkei.com/politics/defense/japan-internal-politics-drive-talks-on-allowing-us-nuclear-armed-ships",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
       "category": "asia",
-      "source": "Nikkei Asia",
-      "title": "Honda taps 49-year-old as new CEO to boost software, match China's speed",
-      "link": "https://asia.nikkei.com/business/automobiles/honda-taps-49-year-old-as-new-ceo-to-boost-software-match-china-s-speed",
+      "source": "BBC World",
+      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-10",
       "language": "EN"
     },
     {
       "category": "asia",
       "source": "BBC Business",
-      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-      "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "BBC World",
-      "title": "Indian state races to fight spread of deadly Nipah virus",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+      "title": "Gatwick Airport announces £7bn investment",
+      "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-10",
       "language": "EN"
     },
@@ -337,25 +305,17 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "EU-Thai trade deal nears, with tuna, sugar, rice in final discussions",
-      "link": "https://asia.nikkei.com/economy/trade/eu-thai-trade-deal-nears-with-tuna-sugar-rice-in-final-discussions",
-      "published": "2026-12-10",
+      "title": "India's tech hub courts Japanese chip investment at Semicon event",
+      "link": "https://asia.nikkei.com/business/tech/semiconductors/india-s-tech-hub-courts-japanese-chip-investment-at-semicon-event",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
       "category": "asia",
       "source": "BBC Business",
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "BBC World",
-      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-      "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10",
       "language": "EN"
     },
     {
@@ -369,24 +329,16 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Japan 2027 property transactions set to match 2026 record",
-      "link": "https://asia.nikkei.com/business/markets/property/japan-2027-property-transactions-set-to-match-2026-record",
-      "published": "2026-12-10",
+      "title": "Japan Tobacco to make takeover bid for Imperial Brands with Marlboro owner",
+      "link": "https://asia.nikkei.com/business/business-deals/japan-tobacco-to-make-takeover-bid-for-imperial-brands-with-marlboro-owner",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
       "category": "asia",
       "source": "BBC Business",
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "BBC World",
-      "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
-      "link": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-09",
       "language": "EN"
     },
@@ -401,17 +353,17 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "China says domestic demand, employment are top 2027 priorities",
-      "link": "https://asia.nikkei.com/economy/china-says-domestic-demand-employment-are-top-2027-priorities",
-      "published": "2026-12-10",
+      "title": "25 years on, China's WTO accession fuels debate as its trade surplus swells",
+      "link": "https://asia.nikkei.com/economy/trade/25-years-on-china-s-wto-accession-fuels-debate-as-its-trade-surplus-swells",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
       "category": "asia",
       "source": "BBC Business",
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08",
+      "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+      "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30",
       "language": "EN"
     },
     {
@@ -425,17 +377,9 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Japan industrial gas supplier Air Water to get $600m investment from Itochu",
-      "link": "https://asia.nikkei.com/business/business-deals/japan-industrial-gas-supplier-air-water-to-get-600m-investment-from-itochu",
-      "published": "2026-12-10",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "BBC Business",
-      "title": "India to release bulk whisky held in trade tariff row",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08",
+      "title": "Itochu-led Japan group to buy Singapore shipper, eyeing ammonia",
+      "link": "https://asia.nikkei.com/business/business-deals/itochu-led-japan-group-to-buy-singapore-shipper-eyeing-ammonia",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
@@ -459,25 +403,25 @@
     {
       "category": "ideas",
       "source": "BBC Business",
-      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-      "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "title": "Gatwick Airport announces £7bn investment",
+      "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-10",
       "language": "EN"
     },
     {
       "category": "ideas",
       "source": "BBC World",
-      "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
-      "link": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
+      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+      "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-10",
       "language": "EN"
     },
     {
       "category": "ideas",
       "source": "BBC Technology",
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10",
       "language": "EN"
     },
     {
@@ -507,48 +451,24 @@
     {
       "category": "ideas",
       "source": "BBC Business",
-      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-      "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
-      "source": "BBC World",
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-      "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10",
       "language": "EN"
     },
     {
       "category": "ideas",
       "source": "Project Syndicate",
-      "title": "Gun Buybacks Work, But Not the Way We Thought",
-      "link": "https://www.project-syndicate.org/commentary/gun-buybacks-can-reduce-nonlethal-firearm-injuries-mexico-city-by-aurora-a-ramirez-alvarez-2026-11",
-      "published": "2026-11-27",
+      "title": "The AI Industry Should Make Something People Want",
+      "link": "https://www.project-syndicate.org/commentary/how-ai-companies-squandered-goodwill-of-american-public-by-brian-judge-2026-11",
+      "published": "2026-11-11",
       "language": "EN"
     },
     {
       "category": "ideas",
       "source": "BBC Business",
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
-      "source": "BBC World",
-      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-      "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
-      "source": "BBC Business",
-      "title": "Living wage campaign sets higher rate for 2027",
-      "link": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-09",
       "language": "EN"
     },
@@ -558,6 +478,14 @@
       "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
       "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-09",
+      "language": "EN"
+    },
+    {
+      "category": "ideas",
+      "source": "BBC Business",
+      "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
+      "link": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-23",
       "language": "EN"
     }
   ],
@@ -570,12 +498,12 @@
     [
       "BBC World",
       "ok",
-      16
+      8
     ],
     [
       "BBC Technology",
       "ok",
-      6
+      4
     ],
     [
       "BIS",
@@ -594,8 +522,8 @@
     ],
     [
       "Project Syndicate",
-      "ok 11",
-      4
+      "ok 10",
+      3
     ],
     [
       "The Economist",
@@ -619,18 +547,18 @@
     ],
     [
       "UNCTAD",
-      "ok 0",
-      0
+      "ok 1",
+      1
     ],
     [
       "FT中文网",
-      "ok 0",
+      "ok 2",
       0
     ],
     [
       "财新",
       "ok 18",
-      6
+      7
     ],
     [
       "第一财经",
@@ -679,7 +607,7 @@
     ],
     [
       "Nikkei Asia",
-      "ok 17",
+      "ok 18",
       10
     ],
     [
