@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11 13:46 UTC",
-  "date_display": "Friday · 11 December 2026",
+  "generated_at": "2026-12-12 13:45 UTC",
+  "date_display": "Saturday · 12 December 2026",
   "world": [
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "UK economy stalls in October but overall growth robust",
-      "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11",
+      "title": "Food bank fears closure could lead to shoplifting",
+      "link": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12",
       "language": "EN"
     },
     {
@@ -20,10 +20,18 @@
     },
     {
       "category": "world",
-      "source": "BBC World",
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "source": "FT中文网",
+      "title": "本周图表：韩国和台湾股市已成为美股芯片板块的代理指标",
+      "link": "https://www.ftchinese.com/interactive/9555e029-538c-4432-804c-6e8c87da1996",
       "published": "2026-12-11",
+      "language": "中文"
+    },
+    {
+      "category": "world",
+      "source": "BBC World",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12",
       "language": "EN"
     },
     {
@@ -37,9 +45,9 @@
     {
       "category": "world",
       "source": "WTO",
-      "title": "Trade Policy Review: European Union",
-      "link": "https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm",
-      "published": "2026-12-08",
+      "title": "Barometer signals resilient goods trade through the end of 2026",
+      "link": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
@@ -61,25 +69,33 @@
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11",
+      "title": "Mechanics warn social media DIY car repairs can be dangerous",
+      "link": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "Project Syndicate",
-      "title": "Congress Must Take Back Anti-Inflation Policy",
-      "link": "https://www.project-syndicate.org/commentary/us-congress-should-address-inflation-directly-by-james-k-galbraith-2026-12",
-      "published": "2026-12-10",
+      "title": "More Representatives Means Less Representation in India",
+      "link": "https://www.project-syndicate.org/commentary/bjp-expansion-of-lok-sabha-will-undermine-india-democracy-by-shashi-tharoor-2026-12",
+      "published": "2026-12-11",
       "language": "EN"
     },
     {
       "category": "world",
-      "source": "BBC World",
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "source": "FT中文网",
+      "title": "美国消费者囤货、取消航班，应对科技故障引发的混乱",
+      "link": "https://www.ftchinese.com/interactive/1f100a85-7a43-4a9e-a6df-5ba83772e735",
       "published": "2026-12-11",
+      "language": "中文"
+    },
+    {
+      "category": "world",
+      "source": "BBC World",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12",
       "language": "EN"
     },
     {
@@ -93,65 +109,41 @@
     {
       "category": "world",
       "source": "WTO",
-      "title": "MSME Group sees expansion, discusses entrepreneurship, ongoing support for small traders",
-      "link": "https://www.wto.org/english/news_e/news26_e/igmsm_07dec26_579_e.htm",
-      "published": "2026-12-07",
+      "title": "Trade Policy Review: European Union",
+      "link": "https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm",
+      "published": "2026-12-08",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "title": "UK economy stalls in October but overall growth robust",
+      "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-11",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "Project Syndicate",
-      "title": "What Small States Can Teach the World’s Largest Economies",
-      "link": "https://www.project-syndicate.org/commentary/small-countries-should-have-greater-say-in-g20-policy-discussions-by-pepukaye-bardouille-2026-12",
-      "published": "2026-12-09",
+      "title": "Congress Must Take Back Anti-Inflation Policy",
+      "link": "https://www.project-syndicate.org/commentary/us-congress-should-address-inflation-directly-by-james-k-galbraith-2026-12",
+      "published": "2026-12-10",
       "language": "EN"
     },
     {
       "category": "world",
-      "source": "BBC World",
-      "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
-      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "source": "FT中文网",
+      "title": "Anthropic早期投资者指责人工智能实验室将利润置于安全之上",
+      "link": "https://www.ftchinese.com/interactive/d7447077-db41-4790-8a3f-ba792c1fad45",
       "published": "2026-12-11",
-      "language": "EN"
-    },
-    {
-      "category": "world",
-      "source": "财新",
-      "title": "夜读精选｜燃油车需求加速萎缩 11月新能源汽车零售渗透率首次突破七成",
-      "link": "https://www.caixin.com/2026-12-09/102513715.html",
-      "published": "2026-12-09",
       "language": "中文"
     },
     {
       "category": "world",
-      "source": "WTO",
-      "title": "New online database showcases policies supporting women in digital trade",
-      "link": "https://www.wto.org/english/news_e/news26_e/women_07dec26_580_e.htm",
-      "published": "2026-12-07",
-      "language": "EN"
-    },
-    {
-      "category": "world",
-      "source": "BBC Business",
-      "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11",
-      "language": "EN"
-    },
-    {
-      "category": "world",
       "source": "BBC World",
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12",
       "language": "EN"
     },
     {
@@ -165,34 +157,66 @@
     {
       "category": "world",
       "source": "WTO",
-      "title": "Members finish review of Trade Facilitation Agreement, agree steps to boost implementation",
-      "link": "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm",
-      "published": "2026-12-04",
+      "title": "MSME Group sees expansion, discusses entrepreneurship, ongoing support for small traders",
+      "link": "https://www.wto.org/english/news_e/news26_e/igmsm_07dec26_579_e.htm",
+      "published": "2026-12-07",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-      "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11",
+      "language": "EN"
+    },
+    {
+      "category": "world",
+      "source": "FT中文网",
+      "title": "投资者押注“庄家”失利，斯科特•贝森特的市场干预逐渐失效",
+      "link": "https://www.ftchinese.com/interactive/067c9b3f-f836-4c78-aaa9-69535b3f3ada",
+      "published": "2026-12-11",
+      "language": "中文"
+    },
+    {
+      "category": "world",
+      "source": "BBC World",
+      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+      "link": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "财新",
-      "title": "香港及日本多地机场登机系统故障 多家航司航班延误(含视频)",
-      "link": "https://companies.caixin.com/2026-12-09/102513585.html",
+      "title": "夜读精选｜燃油车需求加速萎缩 11月新能源汽车零售渗透率首次突破七成",
+      "link": "https://www.caixin.com/2026-12-09/102513715.html",
       "published": "2026-12-09",
       "language": "中文"
     },
     {
       "category": "world",
-      "source": "BBC Business",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10",
+      "source": "WTO",
+      "title": "New online database showcases policies supporting women in digital trade",
+      "link": "https://www.wto.org/english/news_e/news26_e/women_07dec26_580_e.htm",
+      "published": "2026-12-07",
       "language": "EN"
+    },
+    {
+      "category": "world",
+      "source": "BBC Business",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11",
+      "language": "EN"
+    },
+    {
+      "category": "world",
+      "source": "FT中文网",
+      "title": "塔塔电力警告：中国拟实施的管控措施将阻碍印度的光伏雄心",
+      "link": "https://www.ftchinese.com/interactive/bff76e92-00c7-475f-b9a0-81e00d390d21",
+      "published": "2026-12-10",
+      "language": "中文"
     },
     {
       "category": "world",
@@ -201,9 +225,41 @@
       "link": "https://opinion.caixin.com/2026-12-09/102513605.html",
       "published": "2026-12-09",
       "language": "中文"
+    },
+    {
+      "category": "world",
+      "source": "BBC Business",
+      "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11",
+      "language": "EN"
+    },
+    {
+      "category": "world",
+      "source": "FT中文网",
+      "title": "加迪•艾森科特赢得信任投票，将在以色列组建新政府",
+      "link": "https://www.ftchinese.com/interactive/4c46e87e-b154-4bf3-a4cf-644e8532f421",
+      "published": "2026-12-10",
+      "language": "中文"
+    },
+    {
+      "category": "world",
+      "source": "财新",
+      "title": "香港及日本多地机场登机系统故障 多家航司航班延误(含视频)",
+      "link": "https://companies.caixin.com/2026-12-09/102513585.html",
+      "published": "2026-12-09",
+      "language": "中文"
     }
   ],
   "energy": [
+    {
+      "category": "energy",
+      "source": "BBC World",
+      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+      "link": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12",
+      "language": "EN"
+    },
     {
       "category": "energy",
       "source": "BBC Business",
@@ -214,28 +270,28 @@
     },
     {
       "category": "energy",
+      "source": "FT中文网",
+      "title": "塔塔电力警告：中国拟实施的管控措施将阻碍印度的光伏雄心",
+      "link": "https://www.ftchinese.com/interactive/bff76e92-00c7-475f-b9a0-81e00d390d21",
+      "published": "2026-12-10",
+      "language": "中文"
+    },
+    {
+      "category": "energy",
       "source": "财新",
       "title": "夜读精选｜燃油车需求加速萎缩 11月新能源汽车零售渗透率首次突破七成",
       "link": "https://www.caixin.com/2026-12-09/102513715.html",
       "published": "2026-12-09",
       "language": "中文"
-    },
-    {
-      "category": "energy",
-      "source": "BBC Business",
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
-      "language": "EN"
     }
   ],
   "asia": [
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Japan's Takaichi announces $413bn defense budget for next five years",
-      "link": "https://asia.nikkei.com/politics/defense/japan-s-takaichi-announces-413bn-defense-budget-for-next-five-years",
-      "published": "2026-12-11",
+      "title": "US battery probe poses new tariff threat for China and Asian suppliers",
+      "link": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers",
+      "published": "2026-12-12",
       "language": "EN"
     },
     {
@@ -248,6 +304,30 @@
     },
     {
       "category": "asia",
+      "source": "WTO",
+      "title": "Barometer signals resilient goods trade through the end of 2026",
+      "link": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
+      "published": "2026-12-11",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "Project Syndicate",
+      "title": "More Representatives Means Less Representation in India",
+      "link": "https://www.project-syndicate.org/commentary/bjp-expansion-of-lok-sabha-will-undermine-india-democracy-by-shashi-tharoor-2026-12",
+      "published": "2026-12-11",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "FT中文网",
+      "title": "本周图表：韩国和台湾股市已成为美股芯片板块的代理指标",
+      "link": "https://www.ftchinese.com/interactive/9555e029-538c-4432-804c-6e8c87da1996",
+      "published": "2026-12-11",
+      "language": "中文"
+    },
+    {
+      "category": "asia",
       "source": "BBC Business",
       "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
       "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
@@ -264,6 +344,22 @@
     },
     {
       "category": "asia",
+      "source": "Nikkei Asia",
+      "title": "China's industrial edge blocks Southeast Asia's growth path",
+      "link": "https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path",
+      "published": "2026-12-12",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "BBC World",
+      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
       "source": "WTO",
       "title": "Trade Policy Review: European Union",
       "link": "https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm",
@@ -272,10 +368,26 @@
     },
     {
       "category": "asia",
-      "source": "Nikkei Asia",
-      "title": "Japan internal politics drive talks on allowing US nuclear-armed ships",
-      "link": "https://asia.nikkei.com/politics/defense/japan-internal-politics-drive-talks-on-allowing-us-nuclear-armed-ships",
+      "source": "FT中文网",
+      "title": "Anthropic早期投资者指责人工智能实验室将利润置于安全之上",
+      "link": "https://www.ftchinese.com/interactive/d7447077-db41-4790-8a3f-ba792c1fad45",
       "published": "2026-12-11",
+      "language": "中文"
+    },
+    {
+      "category": "asia",
+      "source": "BBC Business",
+      "title": "Gatwick Airport announces £7bn investment",
+      "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "Nikkei Asia",
+      "title": "US-China AI safety talks falter under fresh chip export curbs",
+      "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs",
+      "published": "2026-12-12",
       "language": "EN"
     },
     {
@@ -283,14 +395,6 @@
       "source": "BBC World",
       "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
       "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "BBC Business",
-      "title": "Gatwick Airport announces £7bn investment",
-      "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-10",
       "language": "EN"
     },
@@ -304,11 +408,11 @@
     },
     {
       "category": "asia",
-      "source": "Nikkei Asia",
-      "title": "India's tech hub courts Japanese chip investment at Semicon event",
-      "link": "https://asia.nikkei.com/business/tech/semiconductors/india-s-tech-hub-courts-japanese-chip-investment-at-semicon-event",
+      "source": "FT中文网",
+      "title": "投资者押注“庄家”失利，斯科特•贝森特的市场干预逐渐失效",
+      "link": "https://www.ftchinese.com/interactive/067c9b3f-f836-4c78-aaa9-69535b3f3ada",
       "published": "2026-12-11",
-      "language": "EN"
+      "language": "中文"
     },
     {
       "category": "asia",
@@ -316,6 +420,14 @@
       "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
       "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-10",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "Nikkei Asia",
+      "title": "BYD's Racco struggles to break into Japan's EV market",
+      "link": "https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-s-racco-struggles-to-break-into-japan-s-ev-market",
+      "published": "2026-12-12",
       "language": "EN"
     },
     {
@@ -328,18 +440,26 @@
     },
     {
       "category": "asia",
-      "source": "Nikkei Asia",
-      "title": "Japan Tobacco to make takeover bid for Imperial Brands with Marlboro owner",
-      "link": "https://asia.nikkei.com/business/business-deals/japan-tobacco-to-make-takeover-bid-for-imperial-brands-with-marlboro-owner",
-      "published": "2026-12-11",
-      "language": "EN"
+      "source": "FT中文网",
+      "title": "塔塔电力警告：中国拟实施的管控措施将阻碍印度的光伏雄心",
+      "link": "https://www.ftchinese.com/interactive/bff76e92-00c7-475f-b9a0-81e00d390d21",
+      "published": "2026-12-10",
+      "language": "中文"
     },
     {
       "category": "asia",
       "source": "BBC Business",
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09",
+      "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+      "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "Nikkei Asia",
+      "title": "Chinese demand for Tokyo condos drops on tougher Japan visa rules",
+      "link": "https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules",
+      "published": "2026-12-12",
       "language": "EN"
     },
     {
@@ -352,18 +472,18 @@
     },
     {
       "category": "asia",
-      "source": "Nikkei Asia",
-      "title": "25 years on, China's WTO accession fuels debate as its trade surplus swells",
-      "link": "https://asia.nikkei.com/economy/trade/25-years-on-china-s-wto-accession-fuels-debate-as-its-trade-surplus-swells",
-      "published": "2026-12-11",
-      "language": "EN"
+      "source": "FT中文网",
+      "title": "2026年市场复盘：美联储、人工智能与地缘冲突带来的投资教训",
+      "link": "https://www.ftchinese.com/interactive/ef266edc-e234-4396-ab95-48f328b62d74",
+      "published": "2026-12-10",
+      "language": "中文"
     },
     {
       "category": "asia",
-      "source": "BBC Business",
-      "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-      "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30",
+      "source": "Nikkei Asia",
+      "title": "Japan Tobacco seeks to buy Imperial Brands with Marlboro owner Altria",
+      "link": "https://asia.nikkei.com/business/business-deals/japan-tobacco-seeks-to-buy-imperial-brands-with-marlboro-owner-altria",
+      "published": "2026-12-12",
       "language": "EN"
     },
     {
@@ -373,46 +493,38 @@
       "link": "https://www.wto.org/english/news_e/news26_e/serv_30nov26_578_e.htm",
       "published": "2026-11-30",
       "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "Nikkei Asia",
-      "title": "Itochu-led Japan group to buy Singapore shipper, eyeing ammonia",
-      "link": "https://asia.nikkei.com/business/business-deals/itochu-led-japan-group-to-buy-singapore-shipper-eyeing-ammonia",
-      "published": "2026-12-11",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "WTO",
-      "title": "Germany contributes EUR 150,000 to promote safe agricultural trade in developing countries",
-      "link": "https://www.wto.org/english/news_e/pres26_e/pr999_569_e.htm",
-      "published": "2026-11-30",
-      "language": "EN"
     }
   ],
   "ideas": [
     {
       "category": "ideas",
-      "source": "Project Syndicate",
-      "title": "The AfD Reveals the Failure of German Politics",
-      "link": "https://www.project-syndicate.org/commentary/rise-of-afd-failure-of-german-mainstream-politics-by-helmut-k-anheier-2026-12",
-      "published": "2026-12-10",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
       "source": "BBC Business",
-      "title": "Gatwick Airport announces £7bn investment",
-      "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10",
+      "title": "Mechanics warn social media DIY car repairs can be dangerous",
+      "link": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12",
       "language": "EN"
     },
     {
       "category": "ideas",
       "source": "BBC World",
-      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-      "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12",
+      "language": "EN"
+    },
+    {
+      "category": "ideas",
+      "source": "FT中文网",
+      "title": "美国消费者囤货、取消航班，应对科技故障引发的混乱",
+      "link": "https://www.ftchinese.com/interactive/1f100a85-7a43-4a9e-a6df-5ba83772e735",
+      "published": "2026-12-11",
+      "language": "中文"
+    },
+    {
+      "category": "ideas",
+      "source": "Project Syndicate",
+      "title": "The AfD Reveals the Failure of German Politics",
+      "link": "https://www.project-syndicate.org/commentary/rise-of-afd-failure-of-german-mainstream-politics-by-helmut-k-anheier-2026-12",
       "published": "2026-12-10",
       "language": "EN"
     },
@@ -442,26 +554,34 @@
     },
     {
       "category": "ideas",
-      "source": "Project Syndicate",
-      "title": "The Fight Against Genocide Gets a New Weapon",
-      "link": "https://www.project-syndicate.org/commentary/icj-finding-that-myanmar-committed-genocide-could-change-state-behavior-by-aarif-abraham-2026-12",
-      "published": "2026-12-04",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
       "source": "BBC Business",
-      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-      "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "title": "Gatwick Airport announces £7bn investment",
+      "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-10",
       "language": "EN"
     },
     {
       "category": "ideas",
+      "source": "BBC World",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12",
+      "language": "EN"
+    },
+    {
+      "category": "ideas",
+      "source": "FT中文网",
+      "title": "Anthropic早期投资者指责人工智能实验室将利润置于安全之上",
+      "link": "https://www.ftchinese.com/interactive/d7447077-db41-4790-8a3f-ba792c1fad45",
+      "published": "2026-12-11",
+      "language": "中文"
+    },
+    {
+      "category": "ideas",
       "source": "Project Syndicate",
-      "title": "The AI Industry Should Make Something People Want",
-      "link": "https://www.project-syndicate.org/commentary/how-ai-companies-squandered-goodwill-of-american-public-by-brian-judge-2026-11",
-      "published": "2026-11-11",
+      "title": "The Fight Against Genocide Gets a New Weapon",
+      "link": "https://www.project-syndicate.org/commentary/icj-finding-that-myanmar-committed-genocide-could-change-state-behavior-by-aarif-abraham-2026-12",
+      "published": "2026-12-04",
       "language": "EN"
     },
     {
@@ -474,11 +594,43 @@
     },
     {
       "category": "ideas",
+      "source": "BBC World",
+      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+      "link": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12",
+      "language": "EN"
+    },
+    {
+      "category": "ideas",
+      "source": "FT中文网",
+      "title": "与克里斯蒂娜•拉加德谈欧洲：央行独立性、数字欧元与AI挑战",
+      "link": "https://www.ftchinese.com/interactive/4b06cca3-2fb4-48fd-9695-a63340f428ec",
+      "published": "2026-12-10",
+      "language": "中文"
+    },
+    {
+      "category": "ideas",
+      "source": "Project Syndicate",
+      "title": "The AI Industry Should Make Something People Want",
+      "link": "https://www.project-syndicate.org/commentary/how-ai-companies-squandered-goodwill-of-american-public-by-brian-judge-2026-11",
+      "published": "2026-11-11",
+      "language": "EN"
+    },
+    {
+      "category": "ideas",
       "source": "BBC Business",
       "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
       "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-09",
       "language": "EN"
+    },
+    {
+      "category": "ideas",
+      "source": "FT中文网",
+      "title": "2026年市场复盘：美联储、人工智能与地缘冲突带来的投资教训",
+      "link": "https://www.ftchinese.com/interactive/ef266edc-e234-4396-ab95-48f328b62d74",
+      "published": "2026-12-10",
+      "language": "中文"
     },
     {
       "category": "ideas",
@@ -493,17 +645,17 @@
     [
       "BBC Business",
       "ok",
-      20
+      18
     ],
     [
       "BBC World",
       "ok",
-      8
+      9
     ],
     [
       "BBC Technology",
       "ok",
-      4
+      3
     ],
     [
       "BIS",
@@ -552,8 +704,8 @@
     ],
     [
       "FT中文网",
-      "ok 2",
-      0
+      "ok 15",
+      11
     ],
     [
       "财新",
@@ -612,7 +764,7 @@
     ],
     [
       "Project Syndicate",
-      "ok 11",
+      "ok 12",
       3
     ],
     [
