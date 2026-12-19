@@ -1,44 +1,36 @@
 {
-  "generated_at": "2026-12-18 04:00 UTC",
-  "date_display": "Friday · 18 December 2026",
+  "generated_at": "2026-12-19 03:56 UTC",
+  "date_display": "Saturday · 19 December 2026",
   "world": [
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-      "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17",
-      "language": "EN"
-    },
-    {
-      "category": "world",
-      "source": "Project Syndicate",
-      "title": "Why Are Countries Still Cutting Trade Deals with Trump?",
-      "link": "https://www.project-syndicate.org/commentary/trump-has-less-leverage-over-his-trading-partners-than-they-think-by-jayati-ghosh-2026-12",
-      "published": "2026-12-17",
-      "language": "EN"
-    },
-    {
-      "category": "world",
-      "source": "FT中文网",
-      "title": "霍华德•卢特尼克听证会实录：美国商务部长与议员激烈交锋，英伟达丑闻成焦点",
-      "link": "https://www.ftchinese.com/interactive/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f",
-      "published": "2026-12-17",
-      "language": "中文"
-    },
-    {
-      "category": "world",
-      "source": "BBC World",
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18",
       "language": "EN"
     },
     {
       "category": "world",
+      "source": "Project Syndicate",
+      "title": "Realism About Baltic War Risk",
+      "link": "https://www.project-syndicate.org/commentary/russia-war-baltic-risk-is-low-by-carl-bildt-2026-12",
+      "published": "2026-12-18",
+      "language": "EN"
+    },
+    {
+      "category": "world",
+      "source": "BBC World",
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
+      "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19",
+      "language": "EN"
+    },
+    {
+      "category": "world",
       "source": "财新",
-      "title": "能源内参｜国内核电低碳价值获认可 零碳电力证书将于2027年首发；伊朗称4艘油轮在霍尔木兹海峡爆炸",
-      "link": "https://www.caixin.com/2026-12-18/102516722.html",
+      "title": "马来西亚无现金支付开始普及 蚂蚁国际能否抓住市场机会｜出海·消费",
+      "link": "https://www.caixin.com/2026-12-19/102516947.html",
       "published": "2026-12-01",
       "language": "中文"
     },
@@ -53,48 +45,40 @@
     {
       "category": "world",
       "source": "BBC Technology",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17",
+      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "Project Syndicate",
-      "title": "The Development Bank Europe Needs",
-      "link": "https://www.project-syndicate.org/commentary/eib-can-catalyze-europe-economic-transformation-by-giulio-boccaletti-2026-12",
+      "title": "Why Are Countries Still Cutting Trade Deals with Trump?",
+      "link": "https://www.project-syndicate.org/commentary/trump-has-less-leverage-over-his-trading-partners-than-they-think-by-jayati-ghosh-2026-12",
       "published": "2026-12-17",
       "language": "EN"
     },
     {
       "category": "world",
-      "source": "FT中文网",
-      "title": "G20透视：三种治理模式，一场全球竞争，谁将塑造人工智能的未来规则？",
-      "link": "https://www.ftchinese.com/story/ebab797c-6f22-45d7-83ed-b031f23abdfa",
-      "published": "2026-12-16",
-      "language": "中文"
-    },
-    {
-      "category": "world",
       "source": "BBC World",
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "财新",
-      "title": "T早报｜欧盟因“成瘾性”对TikTok罚款19亿欧元；快手涉“幽灵外卖”被罚超4亿元；美股三大指数集体大涨英伟达涨11.75%",
-      "link": "https://www.caixin.com/2026-12-18/102516642.html",
+      "title": "11月“新三样”出口增六成 劳动密集型商品出口增速放缓｜贸易月报",
+      "link": "https://companies.caixin.com/2026-12-18/102516899.html",
       "published": "2026-12-01",
       "language": "中文"
     },
@@ -108,10 +92,18 @@
     },
     {
       "category": "world",
+      "source": "BBC Technology",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18",
+      "language": "EN"
+    },
+    {
+      "category": "world",
       "source": "BBC Business",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17",
+      "title": "Late Christmas shopping surge 'essential' says retail association",
+      "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18",
       "language": "EN"
     },
     {
@@ -124,25 +116,9 @@
     },
     {
       "category": "world",
-      "source": "FT中文网",
-      "title": "民主党人质问特朗普政府司法部为何“未能”调查黄仁勋案",
-      "link": "https://www.ftchinese.com/interactive/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125",
-      "published": "2026-12-16",
-      "language": "中文"
-    },
-    {
-      "category": "world",
-      "source": "BBC World",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17",
-      "language": "EN"
-    },
-    {
-      "category": "world",
       "source": "财新",
-      "title": "跨境电商全球监管收紧与竞争加剧 亚马逊如何解局？",
-      "link": "https://www.caixin.com/2026-12-18/102516678.html",
+      "title": "斯坦福硕士芯片公司入主天普股份变16倍妖股 实则财务造假、内幕交易被罚3.9亿元",
+      "link": "https://finance.caixin.com/2026-12-19/102516929.html",
       "published": "2026-12-01",
       "language": "中文"
     },
@@ -157,40 +133,24 @@
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-      "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17",
+      "title": "Gas bills to rise by £237 a year from January",
+      "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "Project Syndicate",
-      "title": "The Global South Cannot Afford a Russian Victory",
-      "link": "https://www.project-syndicate.org/commentary/russian-victory-in-ukraine-would-harm-global-south-by-tatyana-deryugina-et-al-2026-12",
+      "title": "Preventing an AI Apocalypse",
+      "link": "https://www.project-syndicate.org/commentary/how-to-keep-humanity-safe-from-ai-by-peter-singer-2026-12",
       "published": "2026-12-16",
-      "language": "EN"
-    },
-    {
-      "category": "world",
-      "source": "FT中文网",
-      "title": "英伟达接近通过华尔街融资安排向Anthropic出售170亿美元芯片",
-      "link": "https://www.ftchinese.com/interactive/37126882-07b0-4905-be2b-3f07de47f34e",
-      "published": "2026-12-16",
-      "language": "中文"
-    },
-    {
-      "category": "world",
-      "source": "BBC World",
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "财新",
-      "title": "国内核电低碳价值获认可 零碳电力证书将于2027年首发",
-      "link": "https://www.caixin.com/2026-12-18/102516688.html",
+      "title": "监管推动金融纠纷多元化解 打击“非法代理维权”等黑灰产",
+      "link": "https://finance.caixin.com/2026-12-18/102516886.html",
       "published": "2026-12-01",
       "language": "中文"
     },
@@ -205,48 +165,48 @@
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
-      "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17",
+      "title": "Woman struggles to raise cash to keep elderly warm",
+      "link": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18",
       "language": "EN"
     },
     {
       "category": "world",
-      "source": "FT中文网",
-      "title": "Anthropic数据中心合作伙伴TeraWulf发行50亿美元债券",
-      "link": "https://www.ftchinese.com/interactive/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02",
+      "source": "Project Syndicate",
+      "title": "The Global South Cannot Afford a Russian Victory",
+      "link": "https://www.project-syndicate.org/commentary/russian-victory-in-ukraine-would-harm-global-south-by-tatyana-deryugina-et-al-2026-12",
       "published": "2026-12-16",
-      "language": "中文"
+      "language": "EN"
     },
     {
       "category": "world",
       "source": "财新",
-      "title": "欧盟因“成瘾性”对TikTok罚款19亿欧元 TikTok将上诉(含视频)",
-      "link": "https://www.caixin.com/2026-12-17/102516597.html",
+      "title": "夜读精选｜年末“超级央行周”再临 欧日央行同步加息英国维持利率不变",
+      "link": "https://www.caixin.com/2026-12-18/102516845.html",
       "published": "2026-12-01",
       "language": "中文"
     },
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17",
       "language": "EN"
     },
     {
       "category": "world",
-      "source": "FT中文网",
-      "title": "OpenAI的Skydive被誉为消费级AI领域的新突破",
-      "link": "https://www.ftchinese.com/interactive/0f622af3-811c-43b8-98d8-1443c6174a9e",
-      "published": "2026-12-16",
-      "language": "中文"
+      "source": "Project Syndicate",
+      "title": "The Time Is Right to Defend Ukraine With Russia’s Assets",
+      "link": "https://www.project-syndicate.org/commentary/europe-should-fund-ukraine-with-russian-assets-by-andrew-kosenko-and-joseph-e-stiglitz-2026-11",
+      "published": "2026-11-30",
+      "language": "EN"
     },
     {
       "category": "world",
       "source": "财新",
-      "title": "欧盟因\"成瘾性\"对TikTok罚款19亿欧元 TikTok将上诉",
-      "link": "https://www.caixin.com/2026-12-17/102516597.html",
+      "title": "美国会推翻特朗普对爱泼斯坦文件新法案的否决 美司法部称仍将斗争",
+      "link": "https://international.caixin.com/2026-12-18/102516754.html",
       "published": "2026-12-01",
       "language": "中文"
     }
@@ -254,52 +214,36 @@
   "energy": [
     {
       "category": "energy",
-      "source": "FT中文网",
-      "title": "欧盟贸易谈判代表称，欧盟与英国接近达成钢铁关税协议",
-      "link": "https://www.ftchinese.com/interactive/eda016ec-f37c-49dc-9dff-201f8d81d844",
-      "published": "2026-12-15",
-      "language": "中文"
-    },
-    {
-      "category": "energy",
-      "source": "财新",
-      "title": "能源内参｜国内核电低碳价值获认可 零碳电力证书将于2027年首发；伊朗称4艘油轮在霍尔木兹海峡爆炸",
-      "link": "https://www.caixin.com/2026-12-18/102516722.html",
-      "published": "2026-12-01",
-      "language": "中文"
-    },
-    {
-      "category": "energy",
-      "source": "财新",
-      "title": "国内核电低碳价值获认可 零碳电力证书将于2027年首发",
-      "link": "https://www.caixin.com/2026-12-18/102516688.html",
-      "published": "2026-12-01",
-      "language": "中文"
+      "source": "BBC Business",
+      "title": "Gas bills to rise by £237 a year from January",
+      "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18",
+      "language": "EN"
     }
   ],
   "asia": [
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Vietnam fast-tracks airport near Hanoi for APEC leaders",
-      "link": "https://asia.nikkei.com/business/transportation/vietnam-fast-tracks-airport-near-hanoi-for-apec-leaders",
-      "published": "2026-12-18",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "BBC Business",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17",
+      "title": "Japan's defense strategy overhaul a 'step in right direction': Pentagon official",
+      "link": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official",
+      "published": "2026-12-19",
       "language": "EN"
     },
     {
       "category": "asia",
       "source": "BBC World",
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17",
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
+      "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "BBC Business",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18",
       "language": "EN"
     },
     {
@@ -320,34 +264,26 @@
     },
     {
       "category": "asia",
-      "source": "FT中文网",
-      "title": "欧盟贸易谈判代表称，欧盟与英国接近达成钢铁关税协议",
-      "link": "https://www.ftchinese.com/interactive/eda016ec-f37c-49dc-9dff-201f8d81d844",
-      "published": "2026-12-15",
-      "language": "中文"
-    },
-    {
-      "category": "asia",
       "source": "财新",
-      "title": "【财新时间】对话白重恩：投资于改革，从规模扩张到效率提升",
-      "link": "https://video.caixin.com/2026-12-10/102513856.html",
+      "title": "11月“新三样”出口增六成 劳动密集型商品出口增速放缓｜贸易月报",
+      "link": "https://companies.caixin.com/2026-12-18/102516899.html",
       "published": "2026-12-01",
       "language": "中文"
     },
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Asian shares gain after Nvidia powers rise in US tech stocks",
-      "link": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks",
-      "published": "2026-12-18",
+      "title": "Asian soccer ends a year to forget with hard lessons to learn",
+      "link": "https://asia.nikkei.com/spotlight/sports/asian-soccer-ends-a-year-to-forget-with-hard-lessons-to-learn",
+      "published": "2026-12-19",
       "language": "EN"
     },
     {
       "category": "asia",
       "source": "BBC Business",
-      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-      "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17",
       "language": "EN"
     },
     {
@@ -368,18 +304,26 @@
     },
     {
       "category": "asia",
+      "source": "财新",
+      "title": "【财新时间】对话白重恩：投资于改革，从规模扩张到效率提升",
+      "link": "https://video.caixin.com/2026-12-10/102513856.html",
+      "published": "2026-12-01",
+      "language": "中文"
+    },
+    {
+      "category": "asia",
       "source": "Nikkei Asia",
-      "title": "China widens fight against auto price wars as margins erode",
-      "link": "https://asia.nikkei.com/spotlight/policy-asia/china-widens-fight-against-auto-price-wars-as-margins-erode",
-      "published": "2026-12-18",
+      "title": "Trump hints at possible meeting with North Korea's Kim next year",
+      "link": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year",
+      "published": "2026-12-19",
       "language": "EN"
     },
     {
       "category": "asia",
       "source": "BBC Business",
-      "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-      "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30",
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10",
       "language": "EN"
     },
     {
@@ -393,9 +337,17 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Japan civilian control faces scrutiny after SDF officer's death",
-      "link": "https://asia.nikkei.com/politics/defense/japan-civilian-control-faces-scrutiny-after-sdf-officer-s-death",
-      "published": "2026-12-18",
+      "title": "Photo Essay: China's Guangzhou accelerates its urban village overhaul",
+      "link": "https://asia.nikkei.com/spotlight/caixin/photo-essay-china-s-guangzhou-accelerates-its-urban-village-overhaul",
+      "published": "2026-12-19",
+      "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "BBC Business",
+      "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+      "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30",
       "language": "EN"
     },
     {
@@ -409,9 +361,9 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Japan startup uses laser to keep drone flying for 12 hours",
-      "link": "https://asia.nikkei.com/business/technology/japan-startup-uses-laser-to-keep-drone-flying-for-12-hours",
-      "published": "2026-12-18",
+      "title": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
+      "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan",
+      "published": "2026-12-19",
       "language": "EN"
     },
     {
@@ -425,8 +377,8 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "South Korea approves $7.6bn for Texas power plant ahead of Lee-Trump talks",
-      "link": "https://asia.nikkei.com/politics/international-relations/south-korea-approves-7.6bn-for-texas-power-plant-ahead-of-lee-trump-talks",
+      "title": "China widens fight against auto price wars as margins erode",
+      "link": "https://asia.nikkei.com/spotlight/policy-asia/china-widens-fight-against-auto-price-wars-as-margins-erode",
       "published": "2026-12-18",
       "language": "EN"
     }
@@ -434,17 +386,25 @@
   "ideas": [
     {
       "category": "ideas",
+      "source": "BBC Business",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18",
+      "language": "EN"
+    },
+    {
+      "category": "ideas",
       "source": "BBC World",
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18",
       "language": "EN"
     },
     {
       "category": "ideas",
       "source": "BBC Technology",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18",
       "language": "EN"
     },
@@ -459,57 +419,33 @@
     {
       "category": "ideas",
       "source": "BBC Business",
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17",
+      "title": "Late Christmas shopping surge 'essential' says retail association",
+      "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18",
       "language": "EN"
     },
     {
       "category": "ideas",
-      "source": "FT中文网",
-      "title": "G20透视：三种治理模式，一场全球竞争，谁将塑造人工智能的未来规则？",
-      "link": "https://www.ftchinese.com/story/ebab797c-6f22-45d7-83ed-b031f23abdfa",
-      "published": "2026-12-16",
-      "language": "中文"
-    },
-    {
-      "category": "ideas",
-      "source": "BBC World",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17",
+      "source": "BBC Technology",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18",
       "language": "EN"
     },
     {
       "category": "ideas",
       "source": "Project Syndicate",
-      "title": "A Global Partnership That Can Work",
-      "link": "https://www.project-syndicate.org/commentary/eu-should-expand-clean-trade-investment-partnership-beyond-south-africa-by-pierre-leturcq-and-mahendra-shunmoogam-2026-12",
+      "title": "Preventing an AI Apocalypse",
+      "link": "https://www.project-syndicate.org/commentary/how-to-keep-humanity-safe-from-ai-by-peter-singer-2026-12",
       "published": "2026-12-16",
       "language": "EN"
     },
     {
       "category": "ideas",
       "source": "BBC Business",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
-      "source": "FT中文网",
-      "title": "OpenAI的Skydive被誉为消费级AI领域的新突破",
-      "link": "https://www.ftchinese.com/interactive/0f622af3-811c-43b8-98d8-1443c6174a9e",
-      "published": "2026-12-16",
-      "language": "中文"
-    },
-    {
-      "category": "ideas",
-      "source": "BBC World",
-      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-      "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17",
+      "title": "Woman struggles to raise cash to keep elderly warm",
+      "link": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18",
       "language": "EN"
     },
     {
@@ -523,24 +459,24 @@
     {
       "category": "ideas",
       "source": "BBC Business",
-      "title": "Staff and customers relieved budget retailer Poundland saved",
-      "link": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17",
       "language": "EN"
     },
     {
       "category": "ideas",
-      "source": "FT中文网",
-      "title": "Adyen：金融科技界对奢侈品“平替”风潮的回应",
-      "link": "https://www.ftchinese.com/interactive/4d775c22-bf77-4dc3-a53a-e5d28714ce05",
-      "published": "2026-12-16",
-      "language": "中文"
+      "source": "Project Syndicate",
+      "title": "The Time Is Right to Defend Ukraine With Russia’s Assets",
+      "link": "https://www.project-syndicate.org/commentary/europe-should-fund-ukraine-with-russian-assets-by-andrew-kosenko-and-joseph-e-stiglitz-2026-11",
+      "published": "2026-11-30",
+      "language": "EN"
     },
     {
       "category": "ideas",
-      "source": "BBC World",
-      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17",
       "language": "EN"
     },
@@ -551,47 +487,23 @@
       "link": "https://www.project-syndicate.org/commentary/gun-buybacks-can-reduce-nonlethal-firearm-injuries-mexico-city-by-aurora-a-ramirez-alvarez-2026-11",
       "published": "2026-11-27",
       "language": "EN"
-    },
-    {
-      "category": "ideas",
-      "source": "BBC Business",
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
-      "source": "FT中文网",
-      "title": "美国收紧AI芯片出口规定后，甲骨文将向客户退款133亿美元",
-      "link": "https://www.ftchinese.com/interactive/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
-      "published": "2026-12-15",
-      "language": "中文"
-    },
-    {
-      "category": "ideas",
-      "source": "Project Syndicate",
-      "title": "The Future of the Global Disability Agenda",
-      "link": "https://www.project-syndicate.org/commentary/disability-inclusion-rights-in-the-un-must-go-beyond-mainstreaming-by-alberto-vasquez-encalada-2026-11",
-      "published": "2026-11-27",
-      "language": "EN"
     }
   ],
   "source_status": [
     [
       "BBC Business",
       "ok",
-      17
+      19
     ],
     [
       "BBC World",
       "ok",
-      7
+      2
     ],
     [
       "BBC Technology",
       "ok",
-      6
+      5
     ],
     [
       "BIS",
@@ -610,8 +522,8 @@
     ],
     [
       "Project Syndicate",
-      "ok 10",
-      4
+      "ok 11",
+      6
     ],
     [
       "The Economist",
@@ -640,13 +552,13 @@
     ],
     [
       "FT中文网",
-      "ok 14",
-      9
+      "ok 0",
+      0
     ],
     [
       "财新",
       "ok 18",
-      8
+      9
     ],
     [
       "第一财经",
@@ -696,7 +608,7 @@
     [
       "Nikkei Asia",
       "ok 17",
-      8
+      7
     ],
     [
       "Project Syndicate",
