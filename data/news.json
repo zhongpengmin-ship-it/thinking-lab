@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24 04:57 UTC",
-  "date_display": "Thursday · 24 December 2026",
+  "generated_at": "2026-12-25 04:44 UTC",
+  "date_display": "Friday · 25 December 2026",
   "world": [
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "US and China agree to extend trade truce by six months",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24",
       "language": "EN"
     },
@@ -20,10 +20,18 @@
     },
     {
       "category": "world",
+      "source": "FT中文网",
+      "title": "从钢卷到焊管：英国与欧盟碳市场联通对英国工业意味着什么",
+      "link": "https://www.ftchinese.com/interactive/a3404d6e-10f3-4eac-8058-de79986a183e",
+      "published": "2026-12-24",
+      "language": "中文"
+    },
+    {
+      "category": "world",
       "source": "BBC World",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25",
       "language": "EN"
     },
     {
@@ -37,33 +45,41 @@
     {
       "category": "world",
       "source": "BBC Technology",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "Project Syndicate",
-      "title": "Why Are Countries Still Cutting Trade Deals with Trump?",
-      "link": "https://www.project-syndicate.org/commentary/trump-has-less-leverage-over-his-trading-partners-than-they-think-by-jayati-ghosh-2026-12",
-      "published": "2026-12-17",
+      "title": "The AI Productivity Drag",
+      "link": "https://www.project-syndicate.org/commentary/ai-cybersecurity-risks-productivity-drag-by-brian-judge-2026-12",
+      "published": "2026-12-18",
       "language": "EN"
     },
     {
       "category": "world",
-      "source": "BBC World",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "FT中文网",
+      "title": "伯纳姆的十年计划：五年选举周期能否承载长期国家战略？",
+      "link": "https://www.ftchinese.com/story/430bc216-7dcb-44b7-93f8-f7960de0b2e3",
       "published": "2026-12-23",
+      "language": "中文"
+    },
+    {
+      "category": "world",
+      "source": "BBC World",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25",
       "language": "EN"
     },
     {
@@ -77,33 +93,41 @@
     {
       "category": "world",
       "source": "BBC Technology",
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "Project Syndicate",
-      "title": "What Small States Can Teach the World’s Largest Economies",
-      "link": "https://www.project-syndicate.org/commentary/small-countries-should-have-greater-say-in-g20-policy-discussions-by-pepukaye-bardouille-2026-12",
-      "published": "2026-12-09",
+      "title": "Why Are Countries Still Cutting Trade Deals with Trump?",
+      "link": "https://www.project-syndicate.org/commentary/trump-has-less-leverage-over-his-trading-partners-than-they-think-by-jayati-ghosh-2026-12",
+      "published": "2026-12-17",
       "language": "EN"
     },
     {
       "category": "world",
-      "source": "BBC World",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "source": "FT中文网",
+      "title": "欧盟禁运俄液化天然气或为美国带来450亿美元巨额财富",
+      "link": "https://www.ftchinese.com/interactive/dc06fb37-a001-4710-bc43-ad726bc495ae",
       "published": "2026-12-23",
+      "language": "中文"
+    },
+    {
+      "category": "world",
+      "source": "BBC World",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
       "language": "EN"
     },
     {
@@ -117,25 +141,41 @@
     {
       "category": "world",
       "source": "BBC Technology",
-      "title": "007 will return - James Bond game sequel revealed to be in the works",
-      "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19",
       "language": "EN"
     },
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23",
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
       "language": "EN"
     },
     {
       "category": "world",
-      "source": "BBC World",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "source": "Project Syndicate",
+      "title": "What Small States Can Teach the World’s Largest Economies",
+      "link": "https://www.project-syndicate.org/commentary/small-countries-should-have-greater-say-in-g20-policy-discussions-by-pepukaye-bardouille-2026-12",
+      "published": "2026-12-09",
+      "language": "EN"
+    },
+    {
+      "category": "world",
+      "source": "FT中文网",
+      "title": "中国收紧微型涡喷发动机出口管制，乌克兰战事受掣肘",
+      "link": "https://www.ftchinese.com/interactive/54a70def-fd70-4950-bea6-4cfa0bd42def",
       "published": "2026-12-23",
+      "language": "中文"
+    },
+    {
+      "category": "world",
+      "source": "BBC World",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
       "language": "EN"
     },
     {
@@ -149,37 +189,61 @@
     {
       "category": "world",
       "source": "BBC Business",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Council seeks to reassure people over bank details request",
+      "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
+      "language": "EN"
+    },
+    {
+      "category": "world",
+      "source": "FT中文网",
+      "title": "国际能源署：伊朗战争引发的能源供应冲击“影响深远”",
+      "link": "https://www.ftchinese.com/interactive/26a14a5e-391c-460f-9630-49f12b07bd8d",
+      "published": "2026-12-22",
+      "language": "中文"
+    },
+    {
+      "category": "world",
+      "source": "BBC Business",
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23",
       "language": "EN"
     },
     {
       "category": "world",
-      "source": "BBC Business",
-      "title": "Why TV prices are beating inflation",
-      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23",
-      "language": "EN"
+      "source": "FT中文网",
+      "title": "韩国政府确认央行迁址计划 央行员工誓言“全面开战”",
+      "link": "https://www.ftchinese.com/interactive/14b9284d-d695-4181-9170-3ea171a21ad4",
+      "published": "2026-12-22",
+      "language": "中文"
     }
   ],
   "energy": [
     {
       "category": "energy",
-      "source": "BBC Business",
-      "title": "Share Energy set to increase electricity prices by 21%",
-      "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+      "source": "FT中文网",
+      "title": "欧盟禁运俄液化天然气或为美国带来450亿美元巨额财富",
+      "link": "https://www.ftchinese.com/interactive/dc06fb37-a001-4710-bc43-ad726bc495ae",
+      "published": "2026-12-23",
+      "language": "中文"
+    },
+    {
+      "category": "energy",
+      "source": "FT中文网",
+      "title": "国际能源署：伊朗战争引发的能源供应冲击“影响深远”",
+      "link": "https://www.ftchinese.com/interactive/26a14a5e-391c-460f-9630-49f12b07bd8d",
       "published": "2026-12-22",
-      "language": "EN"
+      "language": "中文"
     }
   ],
   "asia": [
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "China's EV threat pushes Toyota and Nissan to look past 70-year rivalry",
-      "link": "https://asia.nikkei.com/business/automobiles/china-s-ev-threat-pushes-toyota-and-nissan-to-look-past-70-year-rivalry",
-      "published": "2026-12-24",
+      "title": "Visual investigation: How location data is siphoned in Japan",
+      "link": "https://asia.nikkei.com/spotlight/cybersecurity/visual-investigation-how-location-data-is-siphoned-in-japan",
+      "published": "2026-12-25",
       "language": "EN"
     },
     {
@@ -193,10 +257,18 @@
     {
       "category": "asia",
       "source": "BBC World",
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23",
       "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "FT中文网",
+      "title": "中国收紧微型涡喷发动机出口管制，乌克兰战事受掣肘",
+      "link": "https://www.ftchinese.com/interactive/54a70def-fd70-4950-bea6-4cfa0bd42def",
+      "published": "2026-12-23",
+      "language": "中文"
     },
     {
       "category": "asia",
@@ -225,9 +297,9 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "US and China extend trade truce by 6 months to July 10",
-      "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10",
-      "published": "2026-12-24",
+      "title": "India's energy shock, AI challenges: Top South Asia stories of 2026",
+      "link": "https://asia.nikkei.com/spotlight/most-read-in-2026/india-s-energy-shock-ai-challenges-top-south-asia-stories-of-2026",
+      "published": "2026-12-25",
       "language": "EN"
     },
     {
@@ -241,10 +313,18 @@
     {
       "category": "asia",
       "source": "BBC World",
-      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-      "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "title": "The doctor taking on India's healthcare giants to save children",
+      "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23",
       "language": "EN"
+    },
+    {
+      "category": "asia",
+      "source": "FT中文网",
+      "title": "韩国政府确认央行迁址计划 央行员工誓言“全面开战”",
+      "link": "https://www.ftchinese.com/interactive/14b9284d-d695-4181-9170-3ea171a21ad4",
+      "published": "2026-12-22",
+      "language": "中文"
     },
     {
       "category": "asia",
@@ -257,9 +337,9 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Hong Kong airport lounge operator eyes demand beyond just flights in Asia",
-      "link": "https://asia.nikkei.com/business/travel-leisure/hong-kong-airport-lounge-operator-eyes-demand-beyond-just-flights-in-asia",
-      "published": "2026-12-24",
+      "title": "Maldives president pushes to revive South Asian economic bloc",
+      "link": "https://asia.nikkei.com/politics/international-relations/maldives-president-pushes-to-revive-south-asian-economic-bloc",
+      "published": "2026-12-25",
       "language": "EN"
     },
     {
@@ -268,14 +348,6 @@
       "title": "China and EU criticise US move to restrict AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22",
-      "language": "EN"
-    },
-    {
-      "category": "asia",
-      "source": "BBC World",
-      "title": "The doctor taking on India's healthcare giants to save children",
-      "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23",
       "language": "EN"
     },
     {
@@ -289,9 +361,9 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Southeast Asians lured into Russia's Ukraine war by fake job offers",
-      "link": "https://asia.nikkei.com/politics/ukraine-war/southeast-asians-lured-into-russia-s-ukraine-war-by-fake-job-offers",
-      "published": "2026-12-24",
+      "title": "Nissan seeks Toyota, Honda investment as Japan auto industry faces shake-up",
+      "link": "https://asia.nikkei.com/business/automobiles/nissan-seeks-toyota-honda-investment-as-japan-auto-industry-faces-shake-up",
+      "published": "2026-12-25",
       "language": "EN"
     },
     {
@@ -313,9 +385,9 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "China's local state-owned enterprises scrap $18bn in bond sales",
-      "link": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-s-local-state-owned-enterprises-scrap-18bn-in-bond-sales",
-      "published": "2026-12-24",
+      "title": "China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn",
+      "link": "https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn",
+      "published": "2026-12-25",
       "language": "EN"
     },
     {
@@ -329,9 +401,9 @@
     {
       "category": "asia",
       "source": "Nikkei Asia",
-      "title": "Pokemon's battle in India: 'Gotta catch' more than just superfans",
-      "link": "https://asia.nikkei.com/business/business-asia/pokemon-s-battle-in-india-gotta-catch-more-than-just-superfans",
-      "published": "2026-12-23",
+      "title": "Russia bars 15 Japanese from entry indefinitely over Japan sanctions",
+      "link": "https://asia.nikkei.com/politics/international-relations/russia-bars-15-japanese-from-entry-indefinitely-over-japan-sanctions",
+      "published": "2026-12-25",
       "language": "EN"
     },
     {
@@ -346,25 +418,33 @@
   "ideas": [
     {
       "category": "ideas",
-      "source": "Project Syndicate",
-      "title": "The World Can’t Wait for the G20",
-      "link": "https://www.project-syndicate.org/commentary/efforts-to-build-better-global-economy-must-go-beyond-g20-by-danny-sriskandarajah-2026-12",
-      "published": "2026-12-23",
+      "source": "BBC World",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25",
       "language": "EN"
     },
     {
       "category": "ideas",
       "source": "BBC Business",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23",
+      "title": "Council seeks to reassure people over bank details request",
+      "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
       "language": "EN"
     },
     {
       "category": "ideas",
-      "source": "BBC World",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
+      "language": "EN"
+    },
+    {
+      "category": "ideas",
+      "source": "Project Syndicate",
+      "title": "The World Can’t Wait for the G20",
+      "link": "https://www.project-syndicate.org/commentary/efforts-to-build-better-global-economy-must-go-beyond-g20-by-danny-sriskandarajah-2026-12",
       "published": "2026-12-23",
       "language": "EN"
     },
@@ -374,6 +454,22 @@
       "title": "Republic of Korea gives CHF 61,500 to WTO Global Trust Fund and Chairs Programme",
       "link": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm",
       "published": "2026-12-22",
+      "language": "EN"
+    },
+    {
+      "category": "ideas",
+      "source": "BBC World",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
+      "language": "EN"
+    },
+    {
+      "category": "ideas",
+      "source": "BBC Business",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23",
       "language": "EN"
     },
     {
@@ -394,18 +490,18 @@
     },
     {
       "category": "ideas",
-      "source": "BBC Business",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22",
+      "source": "BBC World",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
       "language": "EN"
     },
     {
       "category": "ideas",
-      "source": "BBC World",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23",
+      "source": "BBC Business",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22",
       "language": "EN"
     },
     {
@@ -434,14 +530,6 @@
     },
     {
       "category": "ideas",
-      "source": "BBC Technology",
-      "title": "007 will return - James Bond game sequel revealed to be in the works",
-      "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
       "source": "Project Syndicate",
       "title": "Middle Powers Are Hedging Against the US",
       "link": "https://www.project-syndicate.org/commentary/canada-india-trade-deal-reflects-broader-effort-by-middle-powers-to-hedge-by-brahma-chellaney-2026-12",
@@ -459,17 +547,9 @@
     {
       "category": "ideas",
       "source": "Project Syndicate",
-      "title": "The AfD Reveals the Failure of German Politics",
-      "link": "https://www.project-syndicate.org/commentary/rise-of-afd-failure-of-german-mainstream-politics-by-helmut-k-anheier-2026-12",
-      "published": "2026-12-10",
-      "language": "EN"
-    },
-    {
-      "category": "ideas",
-      "source": "BBC Business",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20",
+      "title": "The AI Productivity Drag",
+      "link": "https://www.project-syndicate.org/commentary/ai-cybersecurity-risks-productivity-drag-by-brian-judge-2026-12",
+      "published": "2026-12-18",
       "language": "EN"
     }
   ],
@@ -487,7 +567,7 @@
     [
       "BBC Technology",
       "ok",
-      10
+      9
     ],
     [
       "BIS",
@@ -507,7 +587,7 @@
     [
       "Project Syndicate",
       "ok 12",
-      3
+      4
     ],
     [
       "The Economist",
@@ -536,8 +616,8 @@
     ],
     [
       "FT中文网",
-      "ok 0",
-      0
+      "ok 10",
+      6
     ],
     [
       "财新",
@@ -592,12 +672,12 @@
     [
       "Nikkei Asia",
       "ok 18",
-      9
+      14
     ],
     [
       "Project Syndicate",
-      "ok 12",
-      6
+      "ok 14",
+      7
     ],
     [
       "The Economist",
